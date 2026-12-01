@@ -1,0 +1,36 @@
+{
+  "binning": {
+    "n_breaks": 50,
+    "boundary": "include_min",
+    "drop_empty": true
+  },
+  "preprocessing": {
+    "gene_normalization": "none",
+    "motif_normalization": "none",
+    "scale_to": 10000,
+    "smooth_window": 1
+  },
+  "clip": {
+    "tf_gene": [-1.5, 1.5],
+    "motif": [-1.5, 1.5],
+    "target": [-1.5, 1.5]
+  },
+  "screen": {
+    "pairwise_rho_min": 0.5,
+    "time_rho_min": 0.5,
+    "require_time_trend": true,
+    "require_auc_order": true
+  },
+  "errors": {
+    "missing_targets": "error",
+    "invalid_curve": "error",
+    "min_targets": 1
+  },
+  "plot": {
+    "enabled": false,
+    "top_n": 12,
+    "tf_gene_clip": [-1.5, 1.5],
+    "motif_clip": [-1.5, 1.5],
+    "target_clip": [-1.5, 1.5]
+  }
+}

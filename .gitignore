@@ -1,0 +1,9 @@
+.Rcheck/
+.Rproj.user/
+*.Rproj
+*.tar.gz
+*.RData
+*.Rhistory
+results/
+data-raw/
+TrajTF_example_output/

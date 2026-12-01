@@ -1,0 +1,8 @@
+export(tfcre_config)
+export(tfcre_read_config)
+export(tfcre_read_four)
+export(tfcre_run)
+importFrom(stats,cor)
+importFrom(stats,setNames)
+importFrom(utils,head)
+importFrom(utils,tail)
